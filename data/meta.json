@@ -1,41 +1,41 @@
 {
-  "updated": "2026-11-16T03:10:01Z",
+  "updated": "2026-11-23T03:09:13Z",
   "source": "Supermarket chains' public price files (Price Transparency regulations)",
   "stores": [
     {
       "chain": "שופרסל",
       "store": "001",
-      "items": 6570
+      "items": 6526
     },
     {
       "chain": "שופרסל",
       "store": "002",
-      "items": 8127
+      "items": 8094
     },
     {
       "chain": "שופרסל",
       "store": "003",
-      "items": 10438
+      "items": 10476
     },
     {
       "chain": "שופרסל",
       "store": "005",
-      "items": 4217
+      "items": 4196
     },
     {
       "chain": "שופרסל",
       "store": "006",
-      "items": 5849
+      "items": 5873
     },
     {
       "chain": "שופרסל",
       "store": "007",
-      "items": 4702
+      "items": 4695
     },
     {
       "chain": "שופרסל",
       "store": "008",
-      "items": 9333
+      "items": 9285
     },
     {
       "chain": "שופרסל",
@@ -45,66 +45,66 @@
     {
       "chain": "שופרסל",
       "store": "018",
-      "items": 3275
+      "items": 3269
     },
     {
       "chain": "שופרסל",
       "store": "032",
-      "items": 4039
+      "items": 4046
     },
     {
       "chain": "יוחננוף",
-      "file": "PriceFull7290803800003-000-073-20261116-004031.gz",
-      "items": 11797
+      "file": "PriceFull7290803800003-000-073-20261123-004031.gz",
+      "items": 11831
     },
     {
       "chain": "יוחננוף",
-      "file": "PriceFull7290803800003-000-060-20261116-004031.gz",
-      "items": 7908
+      "file": "PriceFull7290803800003-000-060-20261123-004031.gz",
+      "items": 7894
     },
     {
       "chain": "יוחננוף",
-      "file": "PriceFull7290803800003-000-059-20261116-004031.gz",
-      "items": 6398
+      "file": "PriceFull7290803800003-000-059-20261123-004031.gz",
+      "items": 6405
     },
     {
       "chain": "יוחננוף",
-      "file": "PriceFull7290803800003-000-055-20261116-004031.gz",
-      "items": 7474
+      "file": "PriceFull7290803800003-000-055-20261123-004031.gz",
+      "items": 7494
     },
     {
       "chain": "יוחננוף",
-      "file": "PriceFull7290803800003-000-054-20261116-004031.gz",
-      "items": 3774
+      "file": "PriceFull7290803800003-000-054-20261123-004031.gz",
+      "items": 3792
     },
     {
       "chain": "רמי לוי",
-      "file": "PriceFull7290058140886-001-737-20261116-001012.gz",
-      "items": 3474
+      "file": "PriceFull7290058140886-001-737-20261123-001018.gz",
+      "items": 3451
     },
     {
       "chain": "רמי לוי",
-      "file": "PriceFull7290058140886-001-736-20261116-001009.gz",
-      "items": 6654
+      "file": "PriceFull7290058140886-001-736-20261123-001007.gz",
+      "items": 6683
     },
     {
       "chain": "רמי לוי",
-      "file": "PriceFull7290058140886-001-735-20261116-001018.gz",
-      "items": 5641
+      "file": "PriceFull7290058140886-001-735-20261123-001003.gz",
+      "items": 5719
     },
     {
       "chain": "רמי לוי",
-      "file": "PriceFull7290058140886-001-734-20261116-001011.gz",
-      "items": 5086
+      "file": "PriceFull7290058140886-001-734-20261123-001006.gz",
+      "items": 5106
     },
     {
       "chain": "רמי לוי",
-      "file": "PriceFull7290058140886-001-733-20261116-001015.gz",
-      "items": 4197
+      "file": "PriceFull7290058140886-001-733-20261123-001018.gz",
+      "items": 4196
     }
   ],
-  "barcodes": 32824,
-  "words": 8820,
+  "barcodes": 32859,
+  "words": 8849,
   "errors": [],
-  "prices": 30388
+  "prices": 30424
 }
